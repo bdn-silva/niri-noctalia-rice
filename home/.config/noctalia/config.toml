@@ -1,0 +1,59 @@
+[shell]
+polkit_agent = true
+
+[bar.default]
+start           = ["workspaces", "media", "visualizer"]
+center          = ["clock"]
+end             = ["sysmon", "tray", "notifications", "clipboard", "volume", "network", "bluetooth", "control-center", "session"]
+
+# Estilo flutuante com cápsulas separadas
+capsule         = true
+capsule_opacity = 0.0
+margin_edge     = 8
+margin_ends     = 12
+background_opacity = 0.0
+compositor_blur = false
+border_width = 0
+
+[widget.cpu]
+type          = "sysmon"
+stat          = "cpu_usage"
+show_value    = true
+visualization = "gauge"
+
+[widget.sysmon]
+type          = "sysmon"
+stat          = "ram_used"
+show_value    = true
+visualization = "gauge"
+
+[widget.disk]
+type          = "sysmon"
+stat          = "disk_used_pct"
+path          = "/"
+show_value    = true
+visualization = "gauge"
+
+[widget.temp]
+type          = "sysmon"
+stat          = "cpu_temp"
+show_value    = true
+visualization = "gauge"
+
+[widget.media]
+type            = "media"
+
+[dock]
+enabled     = false
+position    = "bottom"
+auto_hide   = false
+show_running = true
+show_dots   = true
+icon_size   = 44
+pinned      = ["kitty", "org.gnome.Nautilus", "brave-browser", "code-oss", "cider", "steam"]
+
+[widget.visualizer]
+type = "audio_visualizer"
+
+[widget.clock]
+type = "clock"

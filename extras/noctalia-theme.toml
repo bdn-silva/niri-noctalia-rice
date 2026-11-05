@@ -1,0 +1,9 @@
+# Trecho para o ~/.local/state/noctalia/settings.toml
+# (ou use: noctalia msg color-scheme-set community "Rose Pine Moon")
+[theme]
+community_palette = "Rose Pine Moon"
+mode = "dark"
+source = "community"
+
+    [theme.templates]
+    builtin_ids = [ "btop", "kitty", "cava", "gtk3", "gtk4", "qt" ]

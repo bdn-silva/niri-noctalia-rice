@@ -1,0 +1,74 @@
+"$schema" = 'https://starship.rs/config-schema.json'
+add_newline = true
+
+# Estilo suave: cápsulas arredondadas, uma linha, cores da Rosé Pine
+format = """
+[╭─](#6e6a86)\
+$username[@](#6e6a86)$hostname[ ](#6e6a86)\
+[](fg:#393552)$directory[](fg:#393552) \
+$git_branch$git_status\
+$python$nodejs$rust\
+$fill$cmd_duration$time
+[╰─](#6e6a86)$character"""
+
+[directory]
+style = "bg:#393552 fg:#c4a7e7"
+format = "[ $path ]($style)"
+truncation_length = 3
+truncation_symbol = "…/"
+[directory.substitutions]
+"Documentos" = "󰈙"
+"Downloads" = ""
+"Imagens" = ""
+"Projetos" = "󰲋"
+
+[git_branch]
+symbol = ""
+style = "fg:#ea9a97"
+format = "[ $symbol $branch]($style)"
+
+[git_status]
+style = "fg:#f6c177"
+format = "[ $all_status$ahead_behind]($style)"
+
+[python]
+symbol = ""
+style = "fg:#9ccfd8"
+format = "[ $symbol $version]($style)"
+[nodejs]
+symbol = ""
+style = "fg:#9ccfd8"
+format = "[ $symbol $version]($style)"
+[rust]
+symbol = ""
+style = "fg:#9ccfd8"
+format = "[ $symbol $version]($style)"
+
+[fill]
+symbol = " "
+
+[cmd_duration]
+min_time = 2000
+style = "fg:#6e6a86"
+format = "[ $duration ]($style)"
+
+[time]
+disabled = false
+time_format = "%H:%M"
+style = "fg:#6e6a86"
+format = "[ $time]($style)"
+
+[character]
+success_symbol = "[](#c4a7e7)"
+error_symbol = "[](#eb6f92)"
+
+[username]
+show_always = true
+style_user = "bold #ea9a97"
+style_root = "bold #eb6f92"
+format = "[$user]($style)"
+
+[hostname]
+ssh_only = false
+style = "bold #c4a7e7"
+format = "[$hostname]($style)"

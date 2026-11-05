@@ -1,0 +1,21 @@
+# Pacotes (repositórios oficiais + CachyOS). Nenhum vem do AUR.
+niri
+noctalia
+kitty
+zsh
+zsh-autosuggestions
+zsh-syntax-highlighting
+zsh-completions
+zsh-history-substring-search
+starship
+fastfetch
+eza
+bat
+cava
+cmatrix
+btop
+ttf-meslo-nerd
+adw-gtk-theme
+capitaine-cursors
+nautilus
+imagemagick
