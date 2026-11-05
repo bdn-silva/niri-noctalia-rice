@@ -71,3 +71,8 @@ Full package list: [`packages.txt`](packages.txt).
 - Shell: [Noctalia](https://noctalia.dev) · Compositor: [Niri](https://github.com/YaLTeR/niri)
 - Wallpaper: wallhaven `xewl8o` (not included, all rights to the artist)
 - Fastfetch character: 2B from *NieR: Automata* © Square Enix. Fan use only — swap it for any transparent PNG.
+
+## License
+
+MIT — see [LICENSE](LICENSE). The license covers the configuration files only; it does **not** cover the
+fastfetch character image (`personagem.png`), which is third-party artwork (see Credits).
