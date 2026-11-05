@@ -27,8 +27,8 @@ Paleta: **Rosé Pine Moon**. Tudo vem dos repositórios oficiais e do CachyOS �
 > `~/.config-backups/rice-<data>/`. Rode `./install.sh --dry-run` primeiro.
 
 ```bash
-git clone https://github.com/<seu-usuario>/<este-repo>.git
-cd <este-repo>
+git clone https://github.com/bdn-silva/niri-noctalia-rice.git
+cd niri-noctalia-rice
 ./install.sh --dry-run          # mostra o que seria feito
 ./install.sh --packages         # instala os pacotes (sudo) e copia os arquivos
 ```
